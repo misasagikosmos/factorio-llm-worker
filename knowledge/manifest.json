@@ -1,0 +1,11 @@
+{
+  "topics": [
+    {"topic": "mining", "file": "mining.md", "title": "开矿", "version": "2.1.28", "description": "矿区形状、填矿机、输出格", "sources": ["../docs/03-pitfalls.md", "../tools/mine_upgrade/"]},
+    {"topic": "belts", "file": "belts.md", "title": "皮带与负载均衡", "version": "2.1.28", "description": "双道、地下带、双侧进料与负载均衡", "sources": ["../docs/03-pitfalls.md", "../tools/mine_upgrade/"]},
+    {"topic": "power", "file": "power.md", "title": "电力", "version": "2.1.28", "description": "杆链、变电站辐射、供电半径", "sources": ["../docs/03-pitfalls.md", "../tools/mine_upgrade/"]},
+    {"topic": "logistics", "file": "logistics.md", "title": "物流网络", "version": "2.1.28", "description": "物流网络、roboport 覆盖与蛙跳", "sources": ["../docs/03-pitfalls.md", "../tools/mine_upgrade/"]},
+    {"topic": "rails", "file": "rails.md", "title": "铁路", "version": "2.1.28", "description": "端点模型、贪心延伸、靠右（项目约定）与死端", "sources": ["../docs/03-pitfalls.md", "../tools/mine_upgrade/"]},
+    {"topic": "station", "file": "station.md", "title": "车站", "version": "2.1.28", "description": "装车覆盖、信号链（C2/C1）、限车", "sources": ["../docs/03-pitfalls.md", "../tools/mine_upgrade/"]}
+  ]
+}
+

@@ -1,0 +1,11 @@
+{
+  "name": "factorio-llm-worker",
+  "version": "0.1.0",
+  "title": "Factorio LLM Worker",
+  "author": "factorio-llm-worker contributors",
+  "factorio_version": "2.1",
+  "dependencies": [
+    "base >= 2.0"
+  ],
+  "description": "Game-level ops for AI agents over RCON: station/circuit/train/logistics inspection and configuration. Written from scratch; no character binding."
+}

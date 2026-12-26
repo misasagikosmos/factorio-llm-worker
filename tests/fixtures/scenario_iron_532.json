@@ -1,0 +1,2584 @@
+{
+ "scenario_id": "iron-532-2026-12-25",
+ "description": "(532,-85) iron patch, captured live before P0 validator work. First regression scenario: edge-fill plan_mine must be flagged FAIL on coverage.",
+ "environment": {
+  "game": "Factorio 2.1.28",
+  "mod": "factorio-llm-worker 0.1.0"
+ },
+ "request": {
+  "resource_name": "iron-ore",
+  "drill_name": "electric-mining-drill",
+  "drill_footprint": 3,
+  "belt_name": "express-transport-belt",
+  "belt_throughput": 45.0,
+  "output_rate_per_drill": 0.5,
+  "coverage_target": 0.8
+ },
+ "world_snapshot": {
+  "survey_resources": {
+   "meta": {
+    "surface": "nauvis",
+    "area": {
+     "left_top": {
+      "x": 518,
+      "y": -94
+     },
+     "right_bottom": {
+      "x": 547,
+      "y": -76
+     },
+     "width": 29,
+     "height": 18
+    },
+    "tick": 33752293,
+    "truncated": false,
+    "limits": {
+     "entity_limit": 500
+    }
+   },
+   "resources": [
+    {
+     "name": "iron-ore",
+     "tiles": 315,
+     "total_amount": 5265668,
+     "min_amount": 1930,
+     "max_amount": 28995,
+     "bbox": {
+      "left_top": {
+       "x": 518.5,
+       "y": -93.5
+      },
+      "right_bottom": {
+       "x": 543.5,
+       "y": -76.5
+      },
+      "width": 25,
+      "height": 17
+     }
+    }
+   ],
+   "list": [
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 518.5,
+      "y": -93.5
+     },
+     "amount": 12643
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 519.5,
+      "y": -93.5
+     },
+     "amount": 14006
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 518.5,
+      "y": -92.5
+     },
+     "amount": 14128
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 519.5,
+      "y": -92.5
+     },
+     "amount": 15891
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 520.5,
+      "y": -93.5
+     },
+     "amount": 14267
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 521.5,
+      "y": -93.5
+     },
+     "amount": 14240
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 520.5,
+      "y": -92.5
+     },
+     "amount": 16535
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 521.5,
+      "y": -92.5
+     },
+     "amount": 16713
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 522.5,
+      "y": -93.5
+     },
+     "amount": 14888
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 523.5,
+      "y": -93.5
+     },
+     "amount": 16705
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 522.5,
+      "y": -92.5
+     },
+     "amount": 17210
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 523.5,
+      "y": -92.5
+     },
+     "amount": 18783
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 524.5,
+      "y": -93.5
+     },
+     "amount": 19491
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 525.5,
+      "y": -93.5
+     },
+     "amount": 22544
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 524.5,
+      "y": -92.5
+     },
+     "amount": 21298
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 525.5,
+      "y": -92.5
+     },
+     "amount": 24092
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 526.5,
+      "y": -93.5
+     },
+     "amount": 24982
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 527.5,
+      "y": -93.5
+     },
+     "amount": 26228
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 526.5,
+      "y": -92.5
+     },
+     "amount": 26369
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 527.5,
+      "y": -92.5
+     },
+     "amount": 27661
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 528.5,
+      "y": -93.5
+     },
+     "amount": 26301
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 529.5,
+      "y": -93.5
+     },
+     "amount": 25709
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 528.5,
+      "y": -92.5
+     },
+     "amount": 28045
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 529.5,
+      "y": -92.5
+     },
+     "amount": 27720
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 530.5,
+      "y": -93.5
+     },
+     "amount": 24953
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 531.5,
+      "y": -93.5
+     },
+     "amount": 24533
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 530.5,
+      "y": -92.5
+     },
+     "amount": 26695
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 531.5,
+      "y": -92.5
+     },
+     "amount": 26040
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 532.5,
+      "y": -93.5
+     },
+     "amount": 24474
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 533.5,
+      "y": -93.5
+     },
+     "amount": 24351
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 532.5,
+      "y": -92.5
+     },
+     "amount": 25901
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 533.5,
+      "y": -92.5
+     },
+     "amount": 25740
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 534.5,
+      "y": -93.5
+     },
+     "amount": 23798
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 534.5,
+      "y": -92.5
+     },
+     "amount": 24949
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 518.5,
+      "y": -91.5
+     },
+     "amount": 15081
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 519.5,
+      "y": -91.5
+     },
+     "amount": 17120
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 518.5,
+      "y": -90.5
+     },
+     "amount": 14987
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 519.5,
+      "y": -90.5
+     },
+     "amount": 17321
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 520.5,
+      "y": -91.5
+     },
+     "amount": 18089
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 521.5,
+      "y": -91.5
+     },
+     "amount": 18515
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 520.5,
+      "y": -90.5
+     },
+     "amount": 18517
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 521.5,
+      "y": -90.5
+     },
+     "amount": 19191
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 522.5,
+      "y": -91.5
+     },
+     "amount": 18978
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 523.5,
+      "y": -91.5
+     },
+     "amount": 20304
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 522.5,
+      "y": -90.5
+     },
+     "amount": 19887
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 523.5,
+      "y": -90.5
+     },
+     "amount": 21141
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 524.5,
+      "y": -91.5
+     },
+     "amount": 22444
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 525.5,
+      "y": -91.5
+     },
+     "amount": 24821
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 524.5,
+      "y": -90.5
+     },
+     "amount": 22986
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 525.5,
+      "y": -90.5
+     },
+     "amount": 24947
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 526.5,
+      "y": -91.5
+     },
+     "amount": 26744
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 527.5,
+      "y": -91.5
+     },
+     "amount": 27886
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 526.5,
+      "y": -90.5
+     },
+     "amount": 26446
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 527.5,
+      "y": -90.5
+     },
+     "amount": 27293
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 528.5,
+      "y": -91.5
+     },
+     "amount": 28478
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 529.5,
+      "y": -91.5
+     },
+     "amount": 28995
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 528.5,
+      "y": -90.5
+     },
+     "amount": 27544
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 529.5,
+      "y": -90.5
+     },
+     "amount": 27186
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 530.5,
+      "y": -91.5
+     },
+     "amount": 27053
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 531.5,
+      "y": -91.5
+     },
+     "amount": 26063
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 530.5,
+      "y": -90.5
+     },
+     "amount": 26092
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 531.5,
+      "y": -90.5
+     },
+     "amount": 25259
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 532.5,
+      "y": -91.5
+     },
+     "amount": 25824
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 533.5,
+      "y": -91.5
+     },
+     "amount": 25694
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 532.5,
+      "y": -90.5
+     },
+     "amount": 25051
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 533.5,
+      "y": -90.5
+     },
+     "amount": 24978
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 534.5,
+      "y": -91.5
+     },
+     "amount": 24928
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 534.5,
+      "y": -90.5
+     },
+     "amount": 24299
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 518.5,
+      "y": -89.5
+     },
+     "amount": 13947
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 519.5,
+      "y": -89.5
+     },
+     "amount": 16420
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 518.5,
+      "y": -88.5
+     },
+     "amount": 12431
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 519.5,
+      "y": -88.5
+     },
+     "amount": 14747
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 520.5,
+      "y": -89.5
+     },
+     "amount": 17734
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 521.5,
+      "y": -89.5
+     },
+     "amount": 18626
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 520.5,
+      "y": -88.5
+     },
+     "amount": 16034
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 521.5,
+      "y": -88.5
+     },
+     "amount": 17084
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 522.5,
+      "y": -89.5
+     },
+     "amount": 19737
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 523.5,
+      "y": -89.5
+     },
+     "amount": 21280
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 522.5,
+      "y": -88.5
+     },
+     "amount": 18604
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 523.5,
+      "y": -88.5
+     },
+     "amount": 20655
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 524.5,
+      "y": -89.5
+     },
+     "amount": 23071
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 525.5,
+      "y": -89.5
+     },
+     "amount": 24789
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 524.5,
+      "y": -88.5
+     },
+     "amount": 22834
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 525.5,
+      "y": -88.5
+     },
+     "amount": 24699
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 526.5,
+      "y": -89.5
+     },
+     "amount": 26019
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 527.5,
+      "y": -89.5
+     },
+     "amount": 26556
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 526.5,
+      "y": -88.5
+     },
+     "amount": 25904
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 527.5,
+      "y": -88.5
+     },
+     "amount": 26258
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 528.5,
+      "y": -89.5
+     },
+     "amount": 26370
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 529.5,
+      "y": -89.5
+     },
+     "amount": 25705
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 528.5,
+      "y": -88.5
+     },
+     "amount": 25786
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 529.5,
+      "y": -88.5
+     },
+     "amount": 24971
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 530.5,
+      "y": -89.5
+     },
+     "amount": 24971
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 531.5,
+      "y": -89.5
+     },
+     "amount": 24550
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 530.5,
+      "y": -88.5
+     },
+     "amount": 24424
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 531.5,
+      "y": -88.5
+     },
+     "amount": 24387
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 532.5,
+      "y": -89.5
+     },
+     "amount": 24484
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 533.5,
+      "y": -89.5
+     },
+     "amount": 24471
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 532.5,
+      "y": -88.5
+     },
+     "amount": 24643
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 533.5,
+      "y": -88.5
+     },
+     "amount": 24758
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 534.5,
+      "y": -89.5
+     },
+     "amount": 23879
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 534.5,
+      "y": -88.5
+     },
+     "amount": 24246
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 518.5,
+      "y": -87.5
+     },
+     "amount": 10723
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 519.5,
+      "y": -87.5
+     },
+     "amount": 12698
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 518.5,
+      "y": -86.5
+     },
+     "amount": 8941
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 519.5,
+      "y": -86.5
+     },
+     "amount": 10430
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 520.5,
+      "y": -87.5
+     },
+     "amount": 13847
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 521.5,
+      "y": -87.5
+     },
+     "amount": 14968
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 520.5,
+      "y": -86.5
+     },
+     "amount": 11368
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 521.5,
+      "y": -86.5
+     },
+     "amount": 12552
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 522.5,
+      "y": -87.5
+     },
+     "amount": 16815
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 523.5,
+      "y": -87.5
+     },
+     "amount": 19358
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 522.5,
+      "y": -86.5
+     },
+     "amount": 14688
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 523.5,
+      "y": -86.5
+     },
+     "amount": 17698
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 524.5,
+      "y": -87.5
+     },
+     "amount": 22113
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 525.5,
+      "y": -87.5
+     },
+     "amount": 24492
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 524.5,
+      "y": -86.5
+     },
+     "amount": 20966
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 525.5,
+      "y": -86.5
+     },
+     "amount": 23832
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 526.5,
+      "y": -87.5
+     },
+     "amount": 25995
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 527.5,
+      "y": -87.5
+     },
+     "amount": 26398
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 526.5,
+      "y": -86.5
+     },
+     "amount": 25663
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 527.5,
+      "y": -86.5
+     },
+     "amount": 26221
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 528.5,
+      "y": -87.5
+     },
+     "amount": 25821
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 529.5,
+      "y": -87.5
+     },
+     "amount": 24927
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 528.5,
+      "y": -86.5
+     },
+     "amount": 25690
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 529.5,
+      "y": -86.5
+     },
+     "amount": 24839
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 530.5,
+      "y": -87.5
+     },
+     "amount": 24454
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 531.5,
+      "y": -87.5
+     },
+     "amount": 24600
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 530.5,
+      "y": -86.5
+     },
+     "amount": 24465
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 531.5,
+      "y": -86.5
+     },
+     "amount": 24783
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 532.5,
+      "y": -87.5
+     },
+     "amount": 25116
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 533.5,
+      "y": -87.5
+     },
+     "amount": 25519
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 532.5,
+      "y": -86.5
+     },
+     "amount": 25489
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 533.5,
+      "y": -86.5
+     },
+     "amount": 26110
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 534.5,
+      "y": -87.5
+     },
+     "amount": 25248
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 534.5,
+      "y": -86.5
+     },
+     "amount": 26061
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 518.5,
+      "y": -85.5
+     },
+     "amount": 6902
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 519.5,
+      "y": -85.5
+     },
+     "amount": 7793
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 518.5,
+      "y": -84.5
+     },
+     "amount": 4870
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 519.5,
+      "y": -84.5
+     },
+     "amount": 5277
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 520.5,
+      "y": -85.5
+     },
+     "amount": 8554
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 521.5,
+      "y": -85.5
+     },
+     "amount": 9851
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 520.5,
+      "y": -84.5
+     },
+     "amount": 5985
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 521.5,
+      "y": -84.5
+     },
+     "amount": 7438
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 522.5,
+      "y": -85.5
+     },
+     "amount": 12257
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 523.5,
+      "y": -85.5
+     },
+     "amount": 15706
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 522.5,
+      "y": -84.5
+     },
+     "amount": 9963
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 523.5,
+      "y": -84.5
+     },
+     "amount": 13462
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 524.5,
+      "y": -85.5
+     },
+     "amount": 19381
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 525.5,
+      "y": -85.5
+     },
+     "amount": 22392
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 524.5,
+      "y": -84.5
+     },
+     "amount": 17055
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 525.5,
+      "y": -84.5
+     },
+     "amount": 19949
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 526.5,
+      "y": -85.5
+     },
+     "amount": 24243
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 527.5,
+      "y": -85.5
+     },
+     "amount": 24839
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 526.5,
+      "y": -84.5
+     },
+     "amount": 21663
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 527.5,
+      "y": -84.5
+     },
+     "amount": 22251
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 528.5,
+      "y": -85.5
+     },
+     "amount": 24464
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 529.5,
+      "y": -85.5
+     },
+     "amount": 23844
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 528.5,
+      "y": -84.5
+     },
+     "amount": 22162
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 529.5,
+      "y": -84.5
+     },
+     "amount": 21928
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 530.5,
+      "y": -85.5
+     },
+     "amount": 23708
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 531.5,
+      "y": -85.5
+     },
+     "amount": 24309
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 530.5,
+      "y": -84.5
+     },
+     "amount": 22058
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 531.5,
+      "y": -84.5
+     },
+     "amount": 22791
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 532.5,
+      "y": -85.5
+     },
+     "amount": 25235
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 533.5,
+      "y": -85.5
+     },
+     "amount": 25938
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 532.5,
+      "y": -84.5
+     },
+     "amount": 23736
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 533.5,
+      "y": -84.5
+     },
+     "amount": 24506
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 534.5,
+      "y": -85.5
+     },
+     "amount": 25998
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 534.5,
+      "y": -84.5
+     },
+     "amount": 24710
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 518.5,
+      "y": -83.5
+     },
+     "amount": 3222
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 519.5,
+      "y": -83.5
+     },
+     "amount": 3496
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 518.5,
+      "y": -82.5
+     },
+     "amount": 2300
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 519.5,
+      "y": -82.5
+     },
+     "amount": 2883
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 520.5,
+      "y": -83.5
+     },
+     "amount": 4299
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 521.5,
+      "y": -83.5
+     },
+     "amount": 5927
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 520.5,
+      "y": -82.5
+     },
+     "amount": 3870
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 521.5,
+      "y": -82.5
+     },
+     "amount": 5602
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 522.5,
+      "y": -83.5
+     },
+     "amount": 8327
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 523.5,
+      "y": -83.5
+     },
+     "amount": 11338
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 522.5,
+      "y": -82.5
+     },
+     "amount": 7717
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 523.5,
+      "y": -82.5
+     },
+     "amount": 9957
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 524.5,
+      "y": -83.5
+     },
+     "amount": 14377
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 525.5,
+      "y": -83.5
+     },
+     "amount": 16856
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 524.5,
+      "y": -82.5
+     },
+     "amount": 12124
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 525.5,
+      "y": -82.5
+     },
+     "amount": 13922
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 526.5,
+      "y": -83.5
+     },
+     "amount": 18348
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 527.5,
+      "y": -83.5
+     },
+     "amount": 18998
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 526.5,
+      "y": -82.5
+     },
+     "amount": 15117
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 527.5,
+      "y": -82.5
+     },
+     "amount": 15964
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 528.5,
+      "y": -83.5
+     },
+     "amount": 19308
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 529.5,
+      "y": -83.5
+     },
+     "amount": 19567
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 528.5,
+      "y": -82.5
+     },
+     "amount": 16689
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 529.5,
+      "y": -82.5
+     },
+     "amount": 17409
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 530.5,
+      "y": -83.5
+     },
+     "amount": 19886
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 531.5,
+      "y": -83.5
+     },
+     "amount": 20419
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 530.5,
+      "y": -82.5
+     },
+     "amount": 17830
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 531.5,
+      "y": -82.5
+     },
+     "amount": 17988
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 532.5,
+      "y": -83.5
+     },
+     "amount": 21122
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 533.5,
+      "y": -83.5
+     },
+     "amount": 21828
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 532.5,
+      "y": -82.5
+     },
+     "amount": 18218
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 533.5,
+      "y": -82.5
+     },
+     "amount": 18635
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 534.5,
+      "y": -83.5
+     },
+     "amount": 22204
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 534.5,
+      "y": -82.5
+     },
+     "amount": 19072
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 518.5,
+      "y": -81.5
+     },
+     "amount": 2066
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 519.5,
+      "y": -81.5
+     },
+     "amount": 3209
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 518.5,
+      "y": -80.5
+     },
+     "amount": 2254
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 519.5,
+      "y": -80.5
+     },
+     "amount": 3950
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 520.5,
+      "y": -81.5
+     },
+     "amount": 4439
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 521.5,
+      "y": -81.5
+     },
+     "amount": 6119
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 520.5,
+      "y": -80.5
+     },
+     "amount": 5399
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 521.5,
+      "y": -80.5
+     },
+     "amount": 6933
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 522.5,
+      "y": -81.5
+     },
+     "amount": 7881
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 523.5,
+      "y": -81.5
+     },
+     "amount": 9447
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 522.5,
+      "y": -80.5
+     },
+     "amount": 8302
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 523.5,
+      "y": -80.5
+     },
+     "amount": 9389
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 524.5,
+      "y": -81.5
+     },
+     "amount": 10716
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 525.5,
+      "y": -81.5
+     },
+     "amount": 11793
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 524.5,
+      "y": -80.5
+     },
+     "amount": 10182
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 525.5,
+      "y": -80.5
+     },
+     "amount": 10917
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 526.5,
+      "y": -81.5
+     },
+     "amount": 12774
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 527.5,
+      "y": -81.5
+     },
+     "amount": 13815
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 526.5,
+      "y": -80.5
+     },
+     "amount": 11786
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 527.5,
+      "y": -80.5
+     },
+     "amount": 12913
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 528.5,
+      "y": -81.5
+     },
+     "amount": 14882
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 529.5,
+      "y": -81.5
+     },
+     "amount": 15895
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 528.5,
+      "y": -80.5
+     },
+     "amount": 14187
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 529.5,
+      "y": -80.5
+     },
+     "amount": 15304
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 530.5,
+      "y": -81.5
+     },
+     "amount": 16324
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 531.5,
+      "y": -81.5
+     },
+     "amount": 16180
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 530.5,
+      "y": -80.5
+     },
+     "amount": 15608
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 531.5,
+      "y": -80.5
+     },
+     "amount": 15196
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 532.5,
+      "y": -81.5
+     },
+     "amount": 15851
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 533.5,
+      "y": -81.5
+     },
+     "amount": 15796
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 532.5,
+      "y": -80.5
+     },
+     "amount": 14456
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 533.5,
+      "y": -80.5
+     },
+     "amount": 13918
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 534.5,
+      "y": -81.5
+     },
+     "amount": 16099
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 534.5,
+      "y": -80.5
+     },
+     "amount": 13940
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 518.5,
+      "y": -79.5
+     },
+     "amount": 2614
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 519.5,
+      "y": -79.5
+     },
+     "amount": 4640
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 518.5,
+      "y": -78.5
+     },
+     "amount": 3167
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 519.5,
+      "y": -78.5
+     },
+     "amount": 5256
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 520.5,
+      "y": -79.5
+     },
+     "amount": 6175
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 521.5,
+      "y": -79.5
+     },
+     "amount": 7559
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 520.5,
+      "y": -78.5
+     },
+     "amount": 6739
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 521.5,
+      "y": -78.5
+     },
+     "amount": 8010
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 522.5,
+      "y": -79.5
+     },
+     "amount": 8653
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 523.5,
+      "y": -79.5
+     },
+     "amount": 9495
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 522.5,
+      "y": -78.5
+     },
+     "amount": 8973
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 523.5,
+      "y": -78.5
+     },
+     "amount": 9681
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 524.5,
+      "y": -79.5
+     },
+     "amount": 10178
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 525.5,
+      "y": -79.5
+     },
+     "amount": 10901
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 524.5,
+      "y": -78.5
+     },
+     "amount": 10258
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 525.5,
+      "y": -78.5
+     },
+     "amount": 11012
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 526.5,
+      "y": -79.5
+     },
+     "amount": 11795
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 527.5,
+      "y": -79.5
+     },
+     "amount": 12992
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 526.5,
+      "y": -78.5
+     },
+     "amount": 12068
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 527.5,
+      "y": -78.5
+     },
+     "amount": 13475
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 528.5,
+      "y": -79.5
+     },
+     "amount": 14373
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 529.5,
+      "y": -79.5
+     },
+     "amount": 15475
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 528.5,
+      "y": -78.5
+     },
+     "amount": 14934
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 529.5,
+      "y": -78.5
+     },
+     "amount": 15971
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 530.5,
+      "y": -79.5
+     },
+     "amount": 15572
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 531.5,
+      "y": -79.5
+     },
+     "amount": 14803
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 530.5,
+      "y": -78.5
+     },
+     "amount": 15857
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 531.5,
+      "y": -78.5
+     },
+     "amount": 14762
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 532.5,
+      "y": -79.5
+     },
+     "amount": 13682
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 533.5,
+      "y": -79.5
+     },
+     "amount": 12821
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 532.5,
+      "y": -78.5
+     },
+     "amount": 13287
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 533.5,
+      "y": -78.5
+     },
+     "amount": 12119
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 534.5,
+      "y": -79.5
+     },
+     "amount": 12603
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 534.5,
+      "y": -78.5
+     },
+     "amount": 11629
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 518.5,
+      "y": -77.5
+     },
+     "amount": 3089
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 519.5,
+      "y": -77.5
+     },
+     "amount": 5063
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 518.5,
+      "y": -76.5
+     },
+     "amount": 1930
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 519.5,
+      "y": -76.5
+     },
+     "amount": 3715
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 520.5,
+      "y": -77.5
+     },
+     "amount": 6510
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 521.5,
+      "y": -77.5
+     },
+     "amount": 7762
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 520.5,
+      "y": -76.5
+     },
+     "amount": 5232
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 521.5,
+      "y": -76.5
+     },
+     "amount": 6591
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 522.5,
+      "y": -77.5
+     },
+     "amount": 8672
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 523.5,
+      "y": -77.5
+     },
+     "amount": 9306
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 522.5,
+      "y": -76.5
+     },
+     "amount": 7553
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 523.5,
+      "y": -76.5
+     },
+     "amount": 8285
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 524.5,
+      "y": -77.5
+     },
+     "amount": 9914
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 525.5,
+      "y": -77.5
+     },
+     "amount": 10910
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 524.5,
+      "y": -76.5
+     },
+     "amount": 9131
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 525.5,
+      "y": -76.5
+     },
+     "amount": 10444
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 526.5,
+      "y": -77.5
+     },
+     "amount": 12347
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 527.5,
+      "y": -77.5
+     },
+     "amount": 14085
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 526.5,
+      "y": -76.5
+     },
+     "amount": 12278
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 527.5,
+      "y": -76.5
+     },
+     "amount": 14373
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 528.5,
+      "y": -77.5
+     },
+     "amount": 15688
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 529.5,
+      "y": -77.5
+     },
+     "amount": 16639
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 528.5,
+      "y": -76.5
+     },
+     "amount": 16070
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 529.5,
+      "y": -76.5
+     },
+     "amount": 16937
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 530.5,
+      "y": -77.5
+     },
+     "amount": 16317
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 531.5,
+      "y": -77.5
+     },
+     "amount": 14866
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 530.5,
+      "y": -76.5
+     },
+     "amount": 16548
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 531.5,
+      "y": -76.5
+     },
+     "amount": 14795
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 532.5,
+      "y": -77.5
+     },
+     "amount": 12908
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 533.5,
+      "y": -77.5
+     },
+     "amount": 11247
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 532.5,
+      "y": -76.5
+     },
+     "amount": 12220
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 533.5,
+      "y": -76.5
+     },
+     "amount": 9946
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 534.5,
+      "y": -77.5
+     },
+     "amount": 10396
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 534.5,
+      "y": -76.5
+     },
+     "amount": 8774
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 535.5,
+      "y": -76.5
+     },
+     "amount": 8853
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 536.5,
+      "y": -76.5
+     },
+     "amount": 9627
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 537.5,
+      "y": -76.5
+     },
+     "amount": 10456
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 538.5,
+      "y": -76.5
+     },
+     "amount": 11045
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 539.5,
+      "y": -76.5
+     },
+     "amount": 11202
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 540.5,
+      "y": -76.5
+     },
+     "amount": 10474
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 541.5,
+      "y": -76.5
+     },
+     "amount": 8708
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 542.5,
+      "y": -76.5
+     },
+     "amount": 6114
+    },
+    {
+     "name": "iron-ore",
+     "position": {
+      "x": 543.5,
+      "y": -76.5
+     },
+     "amount": 3175
+    }
+   ]
+  }
+ }
+}

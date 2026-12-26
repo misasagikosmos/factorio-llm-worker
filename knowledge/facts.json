@@ -1,0 +1,112 @@
+{
+  "facts": [
+    {
+      "key": "electric-mining-drill.footprint",
+      "value": 3,
+      "unit": "tiles",
+      "factorio_version": "2.1.28",
+      "evidence": "Live 2026-12-25: 12 electric-mining-drills placed 3x3 at (532,-85) mine; knowledge/mining.md",
+      "status": "verified",
+      "regression_test": "tests/test_facts.py::test_seed_facts_load_and_are_usable"
+    },
+    {
+      "key": "electric-mining-drill.mining_area",
+      "value": 5,
+      "unit": "tiles",
+      "factorio_version": "2.1.28",
+      "evidence": "Vanilla electric mining drill mines a 5x5 area (footprint 3x3, mining radius 2). User-confirmed 2026-12-25: footprint 3x3, coverage 5x5, so layout may leave 1-2 tile gaps between drills for belts/poles. LuaEntityPrototype still exposes no mining_area in 2.1.28 (pitfall AC-2), so value comes from vanilla prototype data, not a live probe.",
+      "status": "documented",
+      "regression_test": "tests/test_facts.py::test_seed_facts_load_and_are_usable"
+    },
+    {
+      "key": "express-transport-belt.throughput",
+      "value": 45,
+      "unit": "items/s",
+      "factorio_version": "2.1.28",
+      "evidence": "Express belt speed 45 tiles/s = 45 items/s in vanilla 2.1 prototype; planning default previously assumed 45.0 without evidence",
+      "status": "documented",
+      "regression_test": "tests/test_facts.py::test_seed_facts_load_and_are_usable"
+    },
+    {
+      "key": "express-transport-belt.lanes",
+      "value": 2,
+      "unit": "lanes",
+      "factorio_version": "2.1.28",
+      "evidence": "knowledge/belts.md: surface belt has 2 transport lines; live get_max_transport_line_index()=2 (2026-12-25). Single-sided feed uses only one lane, so single-side capacity = throughput / lanes.",
+      "status": "documented",
+      "regression_test": "tests/test_facts.py::test_seed_facts_load_and_are_usable"
+    },
+    {
+      "key": "drill.electric-mining-drill.mining_speed",
+      "value": 0.5,
+      "unit": "items/s",
+      "factorio_version": "2.1.28",
+      "evidence": "Live describe_prototype 2026-12-25: electric-mining-drill mining_speed=0.5 (prototypes.entity). Per-drill output rate used by throughput model.",
+      "status": "verified",
+      "regression_test": "tests/test_facts.py::test_seed_facts_load_and_are_usable"
+    },
+    {
+      "key": "express-transport-belt.max_underground_distance",
+      "value": 9,
+      "unit": "tiles",
+      "factorio_version": "2.1.28",
+      "evidence": "knowledge/belts.md: express entry->exit coordinate difference max 9 (underground segment 8 tiles), prototype max_distance",
+      "status": "documented",
+      "regression_test": "tests/test_facts.py::test_facts_from_describe_prototype_maps_belt"
+    },
+    {
+      "key": "roboport.construction_radius",
+      "value": 55,
+      "unit": "tiles",
+      "factorio_version": "2.1.28",
+      "evidence": "docs/06-progress.md Phase 6 correction: construction radius is 55, not 45 (advisor-corrected, live-verified)",
+      "status": "verified",
+      "regression_test": "tests/test_facts.py::test_seed_facts_load_and_are_usable"
+    },
+    {
+      "key": "cargo-wagon.capacity",
+      "value": 2000,
+      "unit": "items",
+      "factorio_version": "2.1.28",
+      "evidence": "Vanilla cargo wagon: 40 inventory slots x 50 stack = 2000 items; plan_station default previously assumed 2000 without evidence",
+      "status": "documented",
+      "regression_test": "tests/test_facts.py::test_plan_station_uses_fact_capacity"
+    },
+    {
+      "key": "direction.north",
+      "value": 0,
+      "unit": "direction_enum",
+      "factorio_version": "2.1.28",
+      "evidence": "Live 2026-12-25: 2.1 direction is 16-step, north=0/east=4/south=8/west=12 (docs/03-pitfalls.md pit AB)",
+      "status": "verified",
+      "regression_test": "tests/test_facts.py::test_seed_facts_load_and_are_usable"
+    },
+    {
+      "key": "direction.east",
+      "value": 4,
+      "unit": "direction_enum",
+      "factorio_version": "2.1.28",
+      "evidence": "Live 2026-12-25: 2.1 direction is 16-step, north=0/east=4/south=8/west=12 (docs/03-pitfalls.md pit AB)",
+      "status": "verified",
+      "regression_test": "tests/test_facts.py::test_seed_facts_load_and_are_usable"
+    },
+    {
+      "key": "direction.south",
+      "value": 8,
+      "unit": "direction_enum",
+      "factorio_version": "2.1.28",
+      "evidence": "Live 2026-12-25: 2.1 direction is 16-step, north=0/east=4/south=8/west=12 (docs/03-pitfalls.md pit AB)",
+      "status": "verified",
+      "regression_test": "tests/test_facts.py::test_seed_facts_load_and_are_usable"
+    },
+    {
+      "key": "direction.west",
+      "value": 12,
+      "unit": "direction_enum",
+      "factorio_version": "2.1.28",
+      "evidence": "Live 2026-12-25: 2.1 direction is 16-step, north=0/east=4/south=8/west=12 (docs/03-pitfalls.md pit AB)",
+      "status": "verified",
+      "regression_test": "tests/test_facts.py::test_seed_facts_load_and_are_usable"
+    }
+  ]
+}
